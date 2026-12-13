@@ -2,8 +2,6 @@
 
 This repository is no longer maintained.
 
-The results published here earlier measured only a special case — the same
-addend added many times — and are superseded.
-
-Current code, benchmarks and corrected results:
+The results published here earlier are superseded. Corrected results and
+an explanation of what changed (section "Changes from the previous version"):
 https://github.com/yur-spiridonov/NPAt_algorithm
